@@ -1,1 +1,16 @@
+# Dependencies
+backend/node_modules/
 
+# Database & environment
+backend/*.db
+backend/*.sqlite
+backend/.env
+
+# C++ build artifacts
+cpp-core/*.out
+cpp-core/*.exe
+cpp-core/*.dSYM/
+
+# OS & editor files
+.DS_Store
+.vscode/
